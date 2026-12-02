@@ -1,6 +1,4 @@
-## Desenvolvedor Web Full Stack  Júnior em formação pela Programadores do Amanhã, com Técnico em Informática. Desenvolve aplicações web com JavaScript, Node.js, Express, React, APIs REST e bancos de dados SQL, aplicando POO, validação de dados e testes automatizados em projetos individuais e em squad. Criou e mantém o cardápio digital do bar onde trabalha (PWA com QR Code, painel de estoque e atualização em tempo real), uma aplicação em uso por clientes reais.
-
-
+##Desenvolvedor Web Full Stack Júnior.
 
 
 <div align="line">
